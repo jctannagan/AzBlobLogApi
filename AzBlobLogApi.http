@@ -1,0 +1,6 @@
+@AzBlobLogApi_HostAddress = http://localhost:5186
+
+GET {{AzBlobLogApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
